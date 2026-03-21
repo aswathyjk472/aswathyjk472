@@ -28,10 +28,6 @@ I am currently pursuing my M.Tech in AI & ML at Rajagiri School of Engineering a
 - Built a crowd monitoring system using **OpenCV + YOLOv3**
 - Triggered alerts when occupancy thresholds were exceeded
 
-### 🪖 Helmet Detection with YOLOv7
-- Custom object detection system to track helmet usage in video footage
-- Implemented using **TensorFlow Object Detection API** and **YOLOv7**
-
 ---
 
 ## 🧰 Skills
